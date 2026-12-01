@@ -1,0 +1,380 @@
+[
+ {
+  "file": "g1_01.png",
+  "group": "g1",
+  "source_file": "hf_g1_02.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "black-forest-labs/FLUX.1-schnell",
+  "tool": "Hugging Face Space (ZeroGPU)",
+  "prompt": "dashcam photo from a car, a yellow city bus parked at the right side of a Vietnamese residential street, a small child stepping out into the road from in front of the parked bus, shophouses, motorbikes parked on sidewalk, overcast daytime, realistic",
+  "seed": 3802,
+  "steps": 4
+ },
+ {
+  "file": "g1_02.png",
+  "group": "g1",
+  "source_file": "hf_g1_03.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "black-forest-labs/FLUX.1-schnell",
+  "tool": "Hugging Face Space (ZeroGPU)",
+  "prompt": "dashcam photo from a car, a yellow city bus parked at the right side of a Vietnamese residential street, a small child stepping out into the road from in front of the parked bus, shophouses, motorbikes parked on sidewalk, overcast daytime, realistic",
+  "seed": 3803,
+  "steps": 4
+ },
+ {
+  "file": "g1_03.png",
+  "group": "g1",
+  "source_file": "hf_g1_04.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "black-forest-labs/FLUX.1-schnell",
+  "tool": "Hugging Face Space (ZeroGPU)",
+  "prompt": "dashcam photo from a car, a yellow city bus parked at the right side of a Vietnamese residential street, a small child stepping out into the road from in front of the parked bus, shophouses, motorbikes parked on sidewalk, overcast daytime, realistic",
+  "seed": 3804,
+  "steps": 4
+ },
+ {
+  "file": "g1_04.png",
+  "group": "g1",
+  "source_file": "hf_g1_05.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "black-forest-labs/FLUX.1-schnell",
+  "tool": "Hugging Face Space (ZeroGPU)",
+  "prompt": "dashcam photo from a car, a yellow city bus parked at the right side of a Vietnamese residential street, a small child stepping out into the road from in front of the parked bus, shophouses, motorbikes parked on sidewalk, overcast daytime, realistic",
+  "seed": 3805,
+  "steps": 4
+ },
+ {
+  "file": "g1_05.png",
+  "group": "g1",
+  "source_file": "hf_g1_06.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "black-forest-labs/FLUX.1-schnell",
+  "tool": "Hugging Face Space (ZeroGPU)",
+  "prompt": "dashcam photo from a car, a yellow city bus parked at the right side of a Vietnamese residential street, a small child stepping out into the road from in front of the parked bus, shophouses, motorbikes parked on sidewalk, overcast daytime, realistic",
+  "seed": 3806,
+  "steps": 4
+ },
+ {
+  "file": "g1_06.png",
+  "group": "g1",
+  "source_file": "hf_g1_07.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "black-forest-labs/FLUX.1-schnell",
+  "tool": "Hugging Face Space (ZeroGPU)",
+  "prompt": "dashcam photo from a car, a yellow city bus parked at the right side of a Vietnamese residential street, a small child stepping out into the road from in front of the parked bus, shophouses, motorbikes parked on sidewalk, overcast daytime, realistic",
+  "seed": 3807,
+  "steps": 4
+ },
+ {
+  "file": "g2_01.png",
+  "group": "g2",
+  "source_file": "g2_01.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, Hanoi street at night, heavy rain, two pedestrians with umbrellas crossing the road in front of the car, cars and a bus ahead with red taillights, wet road reflections, street lights, realistic",
+  "seed": 5201,
+  "steps": 4
+ },
+ {
+  "file": "g2_02.png",
+  "group": "g2",
+  "source_file": "g2_03.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, Hanoi street at night, heavy rain, two pedestrians with umbrellas crossing the road in front of the car, cars and a bus ahead with red taillights, wet road reflections, street lights, realistic",
+  "seed": 5203,
+  "steps": 4
+ },
+ {
+  "file": "g2_03.png",
+  "group": "g2",
+  "source_file": "g2_08.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, Hanoi street at night, heavy rain, two pedestrians with umbrellas crossing the road in front of the car, cars and a bus ahead with red taillights, wet road reflections, street lights, realistic",
+  "seed": 5208,
+  "steps": 4
+ },
+ {
+  "file": "g2_04.png",
+  "group": "g2",
+  "source_file": "g2_v2_02.jpg",
+  "size": [
+   768,
+   408
+  ],
+  "model": "Sana (NVIDIA) qua pollinations.ai",
+  "tool": "pollinations.ai API",
+  "prompt": "two pedestrians with umbrellas walking across a zebra crossing in front of the camera car, Hanoi street at night, heavy rain, cars and a bus ahead with red taillights, wet road reflections, realistic dashcam photo",
+  "seed": 2902,
+  "note": "cắt 24 px dưới để bỏ watermark"
+ },
+ {
+  "file": "g2_05.png",
+  "group": "g2",
+  "source_file": "g2_v2_03.jpg",
+  "size": [
+   768,
+   408
+  ],
+  "model": "Sana (NVIDIA) qua pollinations.ai",
+  "tool": "pollinations.ai API",
+  "prompt": "two pedestrians with umbrellas walking across a zebra crossing in front of the camera car, Hanoi street at night, heavy rain, cars and a bus ahead with red taillights, wet road reflections, realistic dashcam photo",
+  "seed": 2903,
+  "note": "cắt 24 px dưới để bỏ watermark"
+ },
+ {
+  "file": "g3_01.png",
+  "group": "g3",
+  "source_file": "g3_01.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, narrow Vietnamese alley in daytime, several people walking, two cars parked along the wall, motorbikes, shophouses, overhead electric wires, realistic",
+  "seed": 5301,
+  "steps": 4
+ },
+ {
+  "file": "g3_02.png",
+  "group": "g3",
+  "source_file": "g3_02.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, narrow Vietnamese alley in daytime, several people walking, two cars parked along the wall, motorbikes, shophouses, overhead electric wires, realistic",
+  "seed": 5302,
+  "steps": 4
+ },
+ {
+  "file": "g3_03.png",
+  "group": "g3",
+  "source_file": "g3_03.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, narrow Vietnamese alley in daytime, several people walking, two cars parked along the wall, motorbikes, shophouses, overhead electric wires, realistic",
+  "seed": 5303,
+  "steps": 4
+ },
+ {
+  "file": "g3_04.png",
+  "group": "g3",
+  "source_file": "g3_04.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, narrow Vietnamese alley in daytime, several people walking, two cars parked along the wall, motorbikes, shophouses, overhead electric wires, realistic",
+  "seed": 5304,
+  "steps": 4
+ },
+ {
+  "file": "g3_05.png",
+  "group": "g3",
+  "source_file": "g3_05.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, narrow Vietnamese alley in daytime, several people walking, two cars parked along the wall, motorbikes, shophouses, overhead electric wires, realistic",
+  "seed": 5305,
+  "steps": 4
+ },
+ {
+  "file": "g4_01.png",
+  "group": "g4",
+  "source_file": "g4_01.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, Vietnamese road in dense fog, a city bus and two cars ahead, a person standing on the roadside, low visibility, early morning, realistic",
+  "seed": 5401,
+  "steps": 4
+ },
+ {
+  "file": "g4_02.png",
+  "group": "g4",
+  "source_file": "g4_02.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, Vietnamese road in dense fog, a city bus and two cars ahead, a person standing on the roadside, low visibility, early morning, realistic",
+  "seed": 5402,
+  "steps": 4
+ },
+ {
+  "file": "g4_03.png",
+  "group": "g4",
+  "source_file": "g4_05.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, Vietnamese road in dense fog, a city bus and two cars ahead, a person standing on the roadside, low visibility, early morning, realistic",
+  "seed": 5405,
+  "steps": 4
+ },
+ {
+  "file": "g4_04.png",
+  "group": "g4",
+  "source_file": "g4_07.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, Vietnamese road in dense fog, a city bus and two cars ahead, a person standing on the roadside, low visibility, early morning, realistic",
+  "seed": 5407,
+  "steps": 4
+ },
+ {
+  "file": "g4_05.png",
+  "group": "g4",
+  "source_file": "g4_08.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, Vietnamese road in dense fog, a city bus and two cars ahead, a person standing on the roadside, low visibility, early morning, realistic",
+  "seed": 5408,
+  "steps": 4
+ },
+ {
+  "file": "g5_01.png",
+  "group": "g5",
+  "source_file": "g5_01.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, crowded Vietnamese city street at rush hour, many pedestrians crossing, a city bus and several cars in traffic, motorbikes, evening, realistic",
+  "seed": 5501,
+  "steps": 4
+ },
+ {
+  "file": "g5_02.png",
+  "group": "g5",
+  "source_file": "g5_02.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, crowded Vietnamese city street at rush hour, many pedestrians crossing, a city bus and several cars in traffic, motorbikes, evening, realistic",
+  "seed": 5502,
+  "steps": 4
+ },
+ {
+  "file": "g5_03.png",
+  "group": "g5",
+  "source_file": "g5_04.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, crowded Vietnamese city street at rush hour, many pedestrians crossing, a city bus and several cars in traffic, motorbikes, evening, realistic",
+  "seed": 5504,
+  "steps": 4
+ },
+ {
+  "file": "g5_04.png",
+  "group": "g5",
+  "source_file": "g5_06.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "stabilityai/sdxl-turbo",
+  "tool": "diffusers trên Google Colab T4",
+  "prompt": "dashcam photo from a car, crowded Vietnamese city street at rush hour, many pedestrians crossing, a city bus and several cars in traffic, motorbikes, evening, realistic",
+  "seed": 5506,
+  "steps": 4
+ },
+ {
+  "file": "g5_05.png",
+  "group": "g5",
+  "source_file": "hf_g5_01.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "black-forest-labs/FLUX.1-schnell",
+  "tool": "Hugging Face Space (ZeroGPU)",
+  "prompt": "crowded Vietnamese city street at rush hour, many pedestrians crossing the road, a city bus and several cars in traffic, motorbikes, Ho Chi Minh City, evening, view from a car dashcam, realistic photo",
+  "seed": 4201,
+  "steps": 4
+ },
+ {
+  "file": "g5_06.png",
+  "group": "g5",
+  "source_file": "hf_g5_03.png",
+  "size": [
+   1024,
+   576
+  ],
+  "model": "black-forest-labs/FLUX.1-schnell",
+  "tool": "Hugging Face Space (ZeroGPU)",
+  "prompt": "crowded Vietnamese city street at rush hour, many pedestrians crossing the road, a city bus and several cars in traffic, motorbikes, Ho Chi Minh City, evening, view from a car dashcam, realistic photo",
+  "seed": 4203,
+  "steps": 4
+ }
+]
